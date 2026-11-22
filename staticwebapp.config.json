@@ -8,9 +8,5 @@
   "globalHeaders": {
     "X-Content-Type-Options": "nosniff",
     "Referrer-Policy": "strict-origin-when-cross-origin"
-  },
-  "navigationFallback": {
-    "rewrite": "/index.html",
-    "exclude": ["/images/*", "/*.{css,js,xml,txt,json,png,jpg,jpeg,gif,svg,ico,map}"]
   }
 }
