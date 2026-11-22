@@ -41,7 +41,7 @@ google_analytics:
 
 # Your website URL (e.g. http://barryclark.github.io or http://www.barryclark.co)
 # Used for Sitemap.xml and your RSS feed
-url: https://gericault.github.io/
+url: https://blog.frend.pro
 
 # If you're hosting your site at a Project repository on GitHub pages
 # (http://yourusername.github.io/repository-name)
@@ -81,6 +81,10 @@ plugins: #gems
 exclude:
   - Gemfile
   - Gemfile.lock
+  - vendor
+  - .github
+  - .bundle
+  - .jekyll-cache
   - LICENSE
   - README.md
   - CNAME
