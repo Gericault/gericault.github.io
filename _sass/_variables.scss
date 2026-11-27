@@ -3,16 +3,24 @@
 // VARIABLES
 //
 
-// Colors
-$blue: #4183C4;
+// Colors — palette mirrors frend.pro so the two sites read as one letterhead.
+$paper: #f6f4ee;
+$card: #fffdf8;
+$ink: #14201c;
+$inkSoft: #3d4a45;
+$accent: #1f5f4b;
+$accentSoft: #e3ece6;
+$rule: rgba(20, 32, 28, 0.12);
 
-// Grays
+$blue: $accent; // links
+
+// Grays (legacy names, remapped to the frend.pro palette)
 $black: #000;
-$darkerGray: #222;
-$darkGray: #333;
-$gray: #666;
-$lightGray: #eee;
-$white: #fff;
+$darkerGray: $ink;
+$darkGray: $inkSoft;
+$gray: #6b7a72;
+$lightGray: #e9e5db;
+$white: $paper;
 
 // Font stacks
 // Atkinson Hyperlegible (Braille Institute, OFL) — self-hosted in /fonts.
