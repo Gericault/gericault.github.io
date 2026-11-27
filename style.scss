@@ -215,14 +215,40 @@ img {
   flex: none;
 }
 
-.wordmark .mark {
-  display: block;
+/* Periodic-table tile: 26 / Fe, the same mark as frend.pro */
+.el {
+  display: grid;
+  grid-template-areas:
+    "num ."
+    ".   sym";
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
   width: 2.6rem;
   height: 2.6rem;
   max-width: none;
+  padding: 0.22rem 0.3rem;
   border: 1px solid $accent;
   border-radius: 2px;
+  background: transparent;
+  color: $accent;
   flex: none;
+}
+
+.el-num {
+  grid-area: num;
+  font-family: $atkinsonMono;
+  font-size: 0.5rem;
+  line-height: 1;
+  align-self: start;
+}
+
+.el-sym {
+  grid-area: sym;
+  font-family: $atkinson;
+  font-size: 1.15rem;
+  line-height: 1;
+  align-self: end;
+  justify-self: end;
 }
 
 .wordmark-text {
@@ -235,11 +261,12 @@ img {
     display: block;
     font-style: normal;
     font-family: $atkinsonMono;
-    font-size: 0.6rem;
-    letter-spacing: 0.22em;
+    font-size: 0.64rem;
+    letter-spacing: 0.14em;
+    margin-right: -0.14em;
     text-transform: uppercase;
     color: $gray;
-    margin-top: 0.1rem;
+    margin-top: 0.24rem;
   }
 }
 
