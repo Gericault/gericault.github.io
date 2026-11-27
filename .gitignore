@@ -21,3 +21,6 @@ _posts/.obsidian/
 .obsidian/workspace.json
 
 .obsidian/
+
+# Local agent skills (machine-specific, not for publication)
+.hermes/
