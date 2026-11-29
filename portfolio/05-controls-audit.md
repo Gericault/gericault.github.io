@@ -4,9 +4,6 @@ title: "Controls and compliance audit: the ticks are not the work"
 permalink: /portfolio/controls-audit/
 sitemap: false
 ---
-
-# Controls and compliance audit: the ticks are not the work
-
 *Training scenario. The retailer is constructed; the assessment and the recommendations are my own.*
 
 ## The situation
@@ -41,7 +38,7 @@ Physical controls are the opposite pattern. Locks and CCTV are cheap, visible an
 
 ## The three regimes ask different questions
 
-**PCI DSS asks about scope.** Where does cardholder data exist, and can the business prove it is not somewhere nobody looked. The requirement that catches small retailers is the one about not storing what you do not need.
+**PCI DSS asks about scope.** Where does cardholder data exist, and can the business prove it is not somewhere nobody looked. An often overlooked requirement is to not store what you do not need.
 
 **GDPR asks about the clock.** Breach notification to the supervisory authority within 72 hours. That deadline converts incident response from a nice-to-have into something the business cannot meet without a plan and a contact list written down in advance.
 
@@ -53,7 +50,7 @@ Physical controls are the opposite pattern. Locks and CCTV are cheap, visible an
 
 **Encryption, and know what is stored.** Fix the card data flow first. If the retailer stops storing card numbers, a large part of the PCI DSS scope disappears with the risk.
 
-**A tested backup and a written 72-hour process.** GDPR makes the clock a legal deadline, not an aspiration. Both are cheap and both are what small businesses put off.
+**A tested backup and a written 72-hour process.** GDPR makes the clock a legal deadline.
 
 **Asset classification.** The compliance gaps cannot be closed until the retailer knows what it holds and where. Classification is the precondition for every other control on the list.
 

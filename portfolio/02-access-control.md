@@ -4,9 +4,6 @@ title: "Access control: two failures, one principle"
 permalink: /portfolio/access-control/
 sitemap: false
 ---
-
-# Access control: two failures, one principle
-
 *Training scenario. The analysis and the decisions are my own.*
 
 ## The situation

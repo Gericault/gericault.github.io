@@ -4,9 +4,6 @@ title: "Network traffic analysis: two timeouts, two causes"
 permalink: /portfolio/network-traffic-analysis/
 sitemap: false
 ---
-
-# Network traffic analysis: two timeouts, two causes
-
 *Training scenario. The captures were provided; the analysis and the decisions are my own.*
 
 ## The situation
@@ -24,7 +21,7 @@ UDP  client -> resolver:53     no response from resolver
 ICMP resolver -> client        udp port 53 unreachable
 ```
 
-**The ICMP response.** A firewall that drops packets leaves silence, the client retries and gives up. ICMP port unreachable is different, something received the datagram and answered. The packet arrived, there was just nothing listening on 53.
+**The ICMP response.** A firewall that drops packets leaves silence, the user retries and gives up. ICMP port unreachable is different, something received the datagram and answered. The packet arrived, there was just nothing listening on 53.
 
 **What that rules out.** Port 53 is DNS, so the web server was never the problem. The client never resolved the name, so no HTTP request was made. It also rules out a path failure, which times out rather than answering.
 

@@ -4,9 +4,6 @@ title: "Phishing triage and escalation"
 permalink: /portfolio/phishing-triage/
 sitemap: false
 ---
-
-# Phishing triage and escalation
-
 *Training scenario. The triage, the analysis and the decisions are my own.*
 
 ## The situation

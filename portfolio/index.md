@@ -1,11 +1,9 @@
 ---
 layout: page
-title: "Security portfolio"
+title: "Selected work"
 permalink: /portfolio/
 sitemap: false
 ---
-
-# Selected work
 
 I'm a service desk analyst moving into security operations — the work below is the part of that transition I can show rather than describe.
 
