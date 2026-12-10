@@ -12,26 +12,22 @@
   </head>
 
   <body id="top">
-    <a class="skip" href="#main">Skip to content</a>
-
     <div class="wrapper-masthead">
-      <div class="container">
-        <header class="masthead">
-          <a class="wordmark" href="{{ site.baseurl }}/">
-            <span class="el" aria-hidden="true">
-              <span class="el-num">26</span>
-              <span class="el-sym">Fe</span>
-            </span>
-            <span class="wordmark-text">Frend <em>Blog</em></span>
-          </a>
+      <header class="masthead">
+        <a class="wordmark" href="{{ site.baseurl }}/">
+          <span class="el" aria-hidden="true">
+            <span class="el-num">26</span>
+            <span class="el-sym">Fe</span>
+          </span>
+          <span class="wordmark-text">Frend <em>Blog</em></span>
+        </a>
 
-          <nav aria-label="Sections">
-            <a href="https://www.frend.pro/">Main site</a>
-            <a href="{{ site.baseurl }}/">Blog</a>
-            <a href="{{ site.baseurl }}/about">About</a>
-          </nav>
-        </header>
-      </div>
+        <nav aria-label="Sections">
+          <a href="https://www.frend.pro/">Main site</a>
+          <a href="{{ site.baseurl }}/">Blog</a>
+          <a href="{{ site.baseurl }}/about">About</a>
+        </nav>
+      </header>
     </div>
 
     <div id="main" role="main" class="container">
@@ -39,20 +35,18 @@
     </div>
 
     <div class="wrapper-footer">
-      <div class="container">
-        <footer class="footer">
-          <p class="footer-mark">Frend Blog</p>
-          <p class="footer-meta">
-            Writing by Cale Frend · Adelaide, South Australia
-            <br>© {{ site.time | date: "%Y" }} Cale Frend
-          </p>
-          <p class="footer-links">
-            <a href="https://github.com/gericault">GitHub</a>
-            <a href="https://www.linkedin.com/in/cale-frend">LinkedIn</a>
-            <a href="{{ site.baseurl }}/feed.xml">RSS</a>
-          </p>
-        </footer>
-      </div>
+      <footer class="footer">
+        <p class="footer-mark">Frend Blog</p>
+        <p class="footer-meta">
+          Writing by Cale Frend · Adelaide, South Australia
+          <br>© {{ site.time | date: "%Y" }} Cale Frend
+        </p>
+        <p class="footer-links">
+          <a href="https://github.com/gericault">GitHub</a>
+          <a href="https://www.linkedin.com/in/cale-frend">LinkedIn</a>
+          <a href="{{ site.baseurl }}/feed.xml">RSS</a>
+        </p>
+      </footer>
     </div>
 
     {% include analytics.html %}

@@ -12,6 +12,9 @@ $accent: #1f5f4b;
 $accentSoft: #e3ece6;
 $rule: rgba(20, 32, 28, 0.12);
 
+// Same inset as the CV site's --gutter, so both mastheads sit at the same x
+$gutter: clamp(1.25rem, 4vw, 3rem);
+
 $blue: $accent; // links
 
 // Grays (legacy names, remapped to the frend.pro palette)
