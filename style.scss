@@ -55,15 +55,24 @@ html {
 }
 
 body {
-	background: $white;
-  font: 18px/1.4 $atkinson;
+  background: $white;
+  font: 18px/1.6 $atkinson; // 1.6 rather than 1.4 — long-form legibility
   color: $darkGray;
+
+  // Keep the footer at the bottom of the viewport on short pages (404, About)
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+#main {
+  flex: 1 0 auto;
 }
 
 .container {
   margin: 0 auto;
-  max-width: 740px;
-  padding: 0 10px;
+  max-width: 640px; // ~68 characters at 18px
+  padding: 0 20px;
   width: 100%;
 }
 
@@ -72,33 +81,42 @@ h1, h2, h3, h4, h5, h6 {
   color: $darkerGray;
   font-weight: bold;
 
-  line-height: 1.7;
-  margin: 1em 0 15px;
+  line-height: 1.25;
+  margin: 1.6em 0 0.6em;
   padding: 0;
 
   @include mobile {
-    line-height: 1.4;
+    line-height: 1.3;
   }
 }
 
 h1 {
-  font-size: 30px;
-  a {
-    color: inherit;
-  }
+  font-size: clamp(1.75rem, 1.35rem + 1.6vw, 2.25rem);
 }
 
 h2 {
-  font-size: 24px;
+  font-size: clamp(1.35rem, 1.15rem + 0.8vw, 1.6rem);
 }
 
 h3 {
-  font-size: 20px;
+  font-size: clamp(1.15rem, 1.05rem + 0.4vw, 1.3rem);
 }
 
 h4 {
-  font-size: 18px;
+  font-size: 1rem;
   color: $gray;
+}
+
+h1, h2, h3 {
+  a {
+    color: inherit;
+    text-decoration: none;
+
+    &:hover,
+    &:active {
+      color: $accent;
+    }
+  }
 }
 
 p {
@@ -108,9 +126,19 @@ p {
 a {
   color: $blue;
   text-decoration: none;
-	cursor: pointer;
+  cursor: pointer;
   &:hover, &:active {
     color: $blue;
+  }
+}
+
+// Prose links carry an underline — colour alone is not a sufficient affordance
+.entry a {
+  border-bottom: 1px solid $rule;
+
+  &:hover,
+  &:active {
+    border-color: $accent;
   }
 }
 
@@ -145,16 +173,28 @@ strong, b {
 
 img {
   max-width: 100%;
+  height: auto;
+}
+
+// Skip link — off-screen until focused, for keyboard users
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 10;
+  background: $accent;
+  color: $paper;
+  padding: 0.75rem 1rem;
+
+  &:focus {
+    left: 1rem;
+    top: 1rem;
+  }
 }
 
 // Fixes images in popup boxes from Google Translate
 .gmnoprint img {
   max-width: none;
-}
-
-.date {
-  font-style: italic;
-  color: $gray;
 }
 
 // Specify the color of the selection
@@ -254,19 +294,14 @@ img {
 .wordmark-text {
   font-family: $atkinson;
   font-size: 1.12rem;
+  font-weight: 600;
   line-height: 1.15;
   letter-spacing: -0.01em;
 
   em {
-    display: block;
     font-style: normal;
-    font-family: $atkinsonMono;
-    font-size: 0.64rem;
-    letter-spacing: 0.14em;
-    margin-right: -0.14em;
-    text-transform: uppercase;
+    font-weight: 400;
     color: $gray;
-    margin-top: 0.24rem;
   }
 }
 
@@ -304,6 +339,12 @@ img {
 // .main
 //
 
+.page-title {
+  margin: 0 0 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid $rule;
+}
+
 .posts > .post {
   padding-bottom: 2em;
   border-bottom: 1px solid $lightGray;
@@ -312,6 +353,23 @@ img {
 .posts > .post:last-child {
   padding-bottom: 1em;
   border-bottom: none;
+}
+
+.posts > .post h2 {
+  margin: 0 0 0.35rem;
+}
+
+.post-date {
+  margin: 0 0 1.25rem;
+  font-size: 0.85rem;
+  color: $gray;
+}
+
+.back-to-top {
+  margin: 2.5rem 0 0;
+  padding-top: 1.25rem;
+  border-top: 1px solid $rule;
+  font-size: 0.9rem;
 }
 
 .post {
@@ -341,12 +399,59 @@ img {
   background-color: $card;
 }
 
-footer {
-  padding: 20px 0;
-  text-align: center;
+footer.footer {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: start;
+  gap: 0.35rem 2rem;
+  padding: 2rem 0;
+  text-align: left;
+
+  @include mobile {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+}
+
+.footer-mark {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.footer-meta {
+  grid-column: 2;
+  margin: 0;
+  font-size: 0.76rem;
+  color: $gray;
+  line-height: 1.6;
+  text-align: right;
+
+  @include mobile {
+    grid-column: 1;
+    text-align: left;
+  }
+}
+
+.footer-links {
+  grid-column: 2;
+  margin: 0;
+  font-size: 0.8rem;
+  text-align: right;
+
+  @include mobile {
+    grid-column: 1;
+    text-align: left;
+  }
+
+  a {
+    margin-left: 1rem;
+
+    &:first-child {
+      margin-left: 0;
+    }
+  }
 }
 
 // Settled on moving the import of syntax highlighting to the bottom of the CSS
 // ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
 @import "highlights";
-@import "svg-icons";

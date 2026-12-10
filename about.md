@@ -3,8 +3,11 @@ layout: page
 title: About
 permalink: /about/
 ---
-Theodore Gericault was a famous artist; his work 'The Raft of Medusa' is a life sized painting held at the Louvre museum detailing that the journey is only half the fun.
 
-### Contact me
+"The journey is half the fun" refers to Théodore Géricault's *The Raft of the Medusa*, a painting in the Louvre of the survivors of the frigate Méduse after it ran aground in 1816. Calling that voyage "half the fun" is the joke.
 
-[Calefrend@Live.com.au](mailto:Calefrend@Live.com.au)
+The blog is where I write down what I'm working on. The subjects run from the Linux command line and user management through to SQL, Python and web frameworks, with service management frameworks alongside.
+
+## Contact
+
+[calefrend@live.com.au](mailto:calefrend@live.com.au)

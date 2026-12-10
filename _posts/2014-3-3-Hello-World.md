@@ -2,7 +2,7 @@
 layout: post
 title: Hello world, I'm Cale
 date: 2024-10-06 15:30:00 +0930
-excerpt: What this blog is for, what I write about, and how I work.
+description: What this blog is for, what I write about, and how I work.
 ---
 I work in IT, and this is where I write down what I'm working on.
 

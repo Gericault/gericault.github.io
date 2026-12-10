@@ -24,3 +24,6 @@ _posts/.obsidian/
 
 # Local agent skills (machine-specific, not for publication)
 .hermes/
+
+# Jekyll drafts — built only with --drafts, never published
+_drafts/

@@ -2,6 +2,7 @@
 layout: post
 title: Introduction to Python
 date: 2024-10-20 15:30:00 +0930
+description: Variables, control flow, functions, modules and file operations in Python, ending with a regex case study.
 ---
 ## What is Python?
 Python is a simple, widely-used programming language that doesn't require compilation. It's executed directly by an interpreter, making it easy to learn and use. Python has extensive documentation and a large community for support.
@@ -444,8 +445,9 @@ This document contains the definition of what an email should look like; when co
 This RFC5322 compliant regex expression is more clearly readable as a diagram
 
 
-![RFC5322-compliant-regex](https://emailregex.com/wp-content/uploads/sites/2/2014/06/General-Email-Regex-Railroad-Diagram-emailregex.com_.png)
-###### Taken from <a href="https://emailregex.com/wp-content/uploads/sites/2/2014/06/General-Email-Regex-Railroad-Diagram-emailregex.com_.png">https://emailregex.com/wp-content/uploads/sites/2/2014/06/General-Email-Regex-Railroad-Diagram-emailregex.com_.png</a>.
+![RFC5322-compliant-regex]({{ site.baseurl }}/images/email-regex-railroad.png)
+
+###### Diagram from [emailregex.com](https://emailregex.com/).
 
 While an improvement, this is not foolproof. Email addresses can be complex and subject to various rules and standards, best practice is to consider additional factors such as MX record checks, server-side validation and DNS validation to ensure accuracy and security.
 

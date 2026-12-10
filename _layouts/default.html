@@ -1,13 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="en-AU">
   <head>
     <title>{% if page.title %}{{ page.title }} – {% endif %}{{ site.name }} – {{ site.description }}</title>
 
     {% include meta.html %}
-
-    <!--[if lt IE 9]>
-      <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-    <![endif]-->
 
     <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css" />
     <link rel="alternate" type="application/rss+xml" title="{{ site.name }} - {{ site.description }}" href="{{ site.baseurl }}/feed.xml" />
@@ -15,7 +11,9 @@
     <!-- Created with Jekyll Now - http://github.com/barryclark/jekyll-now -->
   </head>
 
-  <body>
+  <body id="top">
+    <a class="skip" href="#main">Skip to content</a>
+
     <div class="wrapper-masthead">
       <div class="container">
         <header class="masthead">
@@ -24,11 +22,11 @@
               <span class="el-num">26</span>
               <span class="el-sym">Fe</span>
             </span>
-            <span class="wordmark-text">Frend<em>Blog</em></span>
+            <span class="wordmark-text">Frend <em>Blog</em></span>
           </a>
 
           <nav aria-label="Sections">
-            <a href="https://www.frend.pro/">Frend.pro</a>
+            <a href="https://www.frend.pro/">Main site</a>
             <a href="{{ site.baseurl }}/">Blog</a>
             <a href="{{ site.baseurl }}/about">About</a>
           </nav>
@@ -43,7 +41,16 @@
     <div class="wrapper-footer">
       <div class="container">
         <footer class="footer">
-          {% include svg-icons.html %}
+          <p class="footer-mark">Frend Blog</p>
+          <p class="footer-meta">
+            Writing by Cale Frend · Adelaide, South Australia
+            <br>© {{ site.time | date: "%Y" }} Cale Frend
+          </p>
+          <p class="footer-links">
+            <a href="https://github.com/gericault">GitHub</a>
+            <a href="https://www.linkedin.com/in/cale-frend">LinkedIn</a>
+            <a href="{{ site.baseurl }}/feed.xml">RSS</a>
+          </p>
         </footer>
       </div>
     </div>

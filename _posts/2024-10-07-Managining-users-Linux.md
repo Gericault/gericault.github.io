@@ -2,6 +2,7 @@
 layout: post
 title: Managing Users in Linux
 date: 2024-10-07 16:00:00 +0930
+description: How Linux prints file permissions, and how to add, modify and remove users and groups.
 ---
 ### Managing users in Linux and their permissions
 The following will be useful for administrating users via a Linux system; this assumes familiarity with ls -la.

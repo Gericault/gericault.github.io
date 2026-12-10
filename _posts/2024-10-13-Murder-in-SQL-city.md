@@ -2,6 +2,7 @@
 layout: post
 title: Murder in SQL city
 date: 2024-10-13 15:30:00 +0930
+description: A walkthrough of Knight Lab's SQL murder mystery, from the crime scene report to the culprit.
 ---
 ### A way to practice SQL
 Knight lab from the Northwestern University in the USA has a great web app that can be used to practice your SQL skills in a fun and engaging manner.

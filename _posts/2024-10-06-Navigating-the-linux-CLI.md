@@ -2,6 +2,7 @@
 layout: post
 title: Navigating the Linux Command Line Interface (CLI)
 date: 2024-10-06 18:30:00 +0930
+description: Navigating the file system, reading and managing files, filtering output, and finding help at the Linux command line.
 ---
 ### A quick crash course to using the Linux command line interface (CLI)
 I will show you how to do the following:

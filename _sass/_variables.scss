@@ -18,9 +18,18 @@ $blue: $accent; // links
 $black: #000;
 $darkerGray: $ink;
 $darkGray: $inkSoft;
-$gray: #6b7a72;
+$gray: #5a6862; // 5.32:1 on $paper — WCAG AA, was #6b7a72 at 4.10:1
 $lightGray: #e9e5db;
 $white: $paper;
+
+// Syntax highlighting — all >= 4.5:1 against $card
+$codeText: #3d4a45;    // 9.12:1
+$codeComment: #5f6d66; // 5.34:1
+$codeKeyword: #1f5f4b; // 7.39:1
+$codeName: #2b4c7e;    // 8.47:1
+$codeString: #7a4a12;  // 7.34:1
+$codeNumber: #6b4a8a;  // 6.95:1
+$codeError: #9b2c2c;   // 7.40:1
 
 // Font stacks
 // Atkinson Hyperlegible (Braille Institute, OFL) — self-hosted in /fonts.
